@@ -1,6 +1,6 @@
 // All portfolio content lives here. Edit this file to update the site.
 export const profile = {
-  name: "Lahiru Avishka",
+  name: "Hi, I'm Lahiru!",
   email: "lahiruavishka01@gmail.com",
   github: "https://github.com/Lahiru-A01",
   linkedin: "https://www.linkedin.com/in/lahiruavishka",
